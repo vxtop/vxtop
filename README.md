@@ -3,10 +3,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <a href="https://vxtop.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="vxtop: carpetas y programas como cubos 3D, con la actividad del equipo en vivo">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="vxtop: carpetas y programas como cubos 3D, con la actividad del equipo en vivo">
 </a>
 
 <h1 align="center">vxtop</h1>
@@ -127,4 +124,4 @@ Cómo contribuir, en [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/p/vxtop/">Ficha del proyecto</a></p>
